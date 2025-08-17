@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "670815849232",
+    "project_id": "sicov-9adf4",
+    "storage_bucket": "sicov-9adf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670815849232:android:97bb46b58568f0eb987395",
+        "android_client_info": {
+          "package_name": "com.uvm.sicov.sicov_uvm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgAM2YZeQWhA8NpypZbogZDGOI1SbQrvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

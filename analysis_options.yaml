@@ -1,0 +1,9 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_const_constructors: true
+    always_use_package_imports: true
+    unnecessary_null_checks: true
+    no_logic_in_create_state: true
